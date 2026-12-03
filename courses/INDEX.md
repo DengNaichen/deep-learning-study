@@ -20,7 +20,7 @@ courses/<course>/
 | Stanford CS336 | Spring 2026；保留官方 assignments 作为自学资料 | [课程主页](https://cs336.stanford.edu/) | [cs336](cs336/) |
 | CSAPP / CMU 15-213 | CS:APP 3e；CMU 15-213 Fall 2026 | [CS:APP](https://csapp.cs.cmu.edu/) · [15-213](https://www.cs.cmu.edu/~213/) | [csapp](csapp/) |
 | MIT 6.S081 / 6.1810 | MIT Fall 2026 | [课程主页](https://pdos.csail.mit.edu/6.S081/2026/) · [Schedule](https://pdos.csail.mit.edu/6.S081/2026/schedule.html) | [6s081](6s081/) |
-| Stanford CS144 | 当前公开课程页面 | [课程主页](https://cs144.stanford.edu/) | [cs144](cs144/) |
+| Stanford CS144 | Fall 2026（`imp` 代码库） | [课程主页](https://cs144.github.io/) · [Starter Repo](https://github.com/cs144/imp) | [cs144](cs144/) |
 | CMU 15-445 | Fall 2026 | [课程主页](https://15445.courses.cs.cmu.edu/fall2026/) · [Assignments](https://15445.courses.cs.cmu.edu/fall2026/assignments.html) | [15-445](15-445/) |
 
 ## 收集规则
@@ -46,5 +46,6 @@ courses/<course>/
 | 资料 | 版本/日期 | 记录 |
 |---|---|---|
 | 本索引 | 2026-09-19 | 初始建立；学习从 2026-10-01 开始 |
+| Stanford CS144 | 2026-12-03 | 固定采用 Fall 2026（`imp` 代码库），补充视频、讲义、Checkpoints、真题与参考手册到 `courses/cs144/README.md` |
 
 每次替换课程版本时，在对应课程目录的 README 中更新版本和日期，不覆盖旧版本的来源记录。
